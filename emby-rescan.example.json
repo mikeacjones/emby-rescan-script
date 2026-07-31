@@ -1,0 +1,6 @@
+{
+  "url": "http://192.168.101.240:8096/emby",
+  "api_key": "REPLACE_WITH_AN_EMBY_API_KEY",
+  "library_ids": [],
+  "timeout": "15s"
+}
